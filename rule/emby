@@ -23,7 +23,7 @@ DOMAIN,emby.pilipiliultra.top # PiliPili - 主线路
 DOMAIN,e01.811920.xyz # TDD Emby
 DOMAIN,link00.okemby.org:8443
 DOMAIN-SUFFIX,sadchicktv.com
-DOMAIN,free.lilyemby.com
+DOMAIN-SUFFIX,free.lilyemby.com
 DOMAIN-SUFFIX,uhdnow.com
 DOMAIN-SUFFIX,nijigem.by
 DOMAIN-SUFFIX,zx.dadagay.com#guai直连
