@@ -23,7 +23,7 @@ payload:
   - DOMAIN,tanhuatv.site #Jellyfin探花TV
   - DOMAIN,guaiguaiemby.83787.de #guaiguaiEmby
   - DOMAIN-SUFFIX,sadchicktv.com
-  - DOMAIN,free.lilyemby.com
+  - DOMAIN-SUFFIX,lilyemby.com
   - DOMAIN-SUFFIX,uhdnow.com
   - DOMAIN-SUFFIX,nijigem.by
   - DOMAIN-SUFFIX,zx.dadagay.com#guai直连
