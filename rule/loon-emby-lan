@@ -10,3 +10,7 @@ DOMAIN-SUFFIX,1e.lol
 # nyamedia 直连
 DOMAIN-SUFFIX,ap-cn01.emby.bangumi.ca
 DOMAIN-SUFFIX,ap-cn02.emby.bangumi.ca
+# 予初公益服
+DOMAIN-SUFFIX,yuchu.tv
+# aytplus emby
+DOMAIN-SUFFIX,aytplus.top
