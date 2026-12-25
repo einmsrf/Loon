@@ -8,7 +8,7 @@ DOMAIN,okemby.wangjunqiang.dev
 # Emos 相关（待确认）
 DOMAIN-KEYWORD,emos
 # Emos 反代
-DOMAIN,emos.1e.lol
+DOMAIN,api.1e.lol
 # nyamedia 直连
 DOMAIN-KEYWORD,ap-cn01.emby.bangumi.ca
 DOMAIN-KEYWORD,ap-cn02.emby.bangumi.ca
