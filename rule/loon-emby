@@ -25,6 +25,6 @@ DOMAIN-SUFFIX,uhdnow.com
 #二次元emby
 DOMAIN-SUFFIX,nijigem.by
 # nyamedia emby
-emby.bangumi.ca
+DOMAIN,emby.bangumi.ca
 #Youno Air emby
-site.younoair.de
+DOMAIN,site.younoair.de
