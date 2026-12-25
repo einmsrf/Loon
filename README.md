@@ -4,9 +4,10 @@
 
 | 文件 | Loon 订阅策略 | 用途 |
 |---|---|---|
-| `rule/emby` | Emby | Emby 服务器，走 Emby 策略组 |
+| `rule/loon-emby` | Emby | Emby 服务器，走 Emby 策略组 |
+| `rule/loon-emby-lan` | DIRECT | Emby 直连服务器 |
 | `rule/loon-proxy` | 香港手动策略 | 指定站点强制走香港代理 |
-| `rule/loon-lan` | DIRECT | Emby 直连服务器、工具站与国内站直连 |
+| `rule/loon-lan` | DIRECT | 工具站与国内站直连 |
 
 订阅地址格式：
 

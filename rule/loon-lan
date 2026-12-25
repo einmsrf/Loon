@@ -2,15 +2,6 @@
 # 在 Loon 中订阅时策略选 DIRECT
 # 每条规则后面的注释写明用途，新增时请一并写注释
 
-# Emby 直连服务器
-DOMAIN,uhd.eemby.qzz.io # Emby 服务器
-DOMAIN,okemby.wangjunqiang.dev # Emby 服务器
-DOMAIN,gy.emby.yun # Emby 服务器
-DOMAIN,emby.sadchicktv.com # Emby 服务器
-DOMAIN-KEYWORD,emos # Emos 相关（待确认）
-DOMAIN-KEYWORD,ap-cn01.emby.bangumi.ca # Emby 服务器
-
-# 工具站与国内站直连
 DOMAIN,v5.langge.uk # 待确认
 DOMAIN,nbtool8.com # NB 工具站，另有 nbtool8.js 脚本处理
 DOMAIN-KEYWORD,flowaccess # 待确认
