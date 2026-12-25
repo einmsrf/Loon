@@ -2,7 +2,7 @@
 # 在 Loon 中订阅时策略选 DIRECT
 # 每条规则上方注释写明用途，新增时请一并写注释；注释不能写在规则行尾，Loon 不认
 
-# 待确认
+# 漫画
 DOMAIN,v5.langge.uk
 # NB 工具站，另有 nbtool8.js 脚本处理
 DOMAIN,nbtool8.com
@@ -10,19 +10,17 @@ DOMAIN,nbtool8.com
 DOMAIN-KEYWORD,flowaccess
 # CDN
 DOMAIN-KEYWORD,fastboostcdn.com
-# 待确认
-DOMAIN-KEYWORD,webmota.com
 # RevenueCat 订阅校验接口，配合重写规则
 DOMAIN,api.rc-backup.com
-# 认证域名，归属待确认
+# Apple 中继服务器
 DOMAIN-KEYWORD,cable.auth.com
-# 待确认，疑似漫画/小说站
+# 乐悦动漫
 DOMAIN-KEYWORD,tiaomans
-# 待确认
-DOMAIN-KEYWORD,bzmgcn
-# 包子漫画（待确认）
+# 包子漫画
+DOMAIN-KEYWORD,webmota.com
 DOMAIN-KEYWORD,baozi
-# 待确认
+DOMAIN-KEYWORD,bzmgcn
+# 爱看漫
 DOMAIN-KEYWORD,ikmmh.com
 # 待确认
 DOMAIN-KEYWORD,gyks.cf
