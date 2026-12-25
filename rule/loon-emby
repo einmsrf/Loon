@@ -1,31 +1,51 @@
 # Emby 代理规则
 # 在 Loon 中订阅时策略选「Emby」
-# 每条规则后面的注释写明用途，新增时请一并写注释
+# 每条规则上方注释写明用途，新增时请一并写注释；注释不能写在规则行尾，Loon 不认
 
-DOMAIN,tv.ash.yt # JMS 机场服
-DOMAIN,ask.ash.yt # ASK 机场服
-DOMAIN,ykk.emby.moe # ykk 机场合作 Emby
+# JMS 机场服
+DOMAIN,tv.ash.yt
+# ASK 机场服
+DOMAIN,ask.ash.yt
+# ykk 机场合作 Emby
+DOMAIN,ykk.emby.moe
 DOMAIN,link00.okemby.org
 DOMAIN,uhdnow.com
-DOMAIN,global.uhdnow.com # UHDNow 国际 CDN 线路
-DOMAIN,guaiguaiemby.83787.de # GUAI Emby
-DOMAIN,tanhuatv.site # Jellyfin 探花 TV
-DOMAIN,emby.aca.best # ACA Emby
-DOMAIN,porn.aca.best # ACA Pron Emby
-DOMAIN,emby.pilipiliultra.com # PiliPili - CF路
-DOMAIN,cf.emby.ml # 垃圾影音 - CF线路
-DOMAIN,stream1.misakaf.org # MisakaF
-DOMAIN,stream2.misakaf.org # MisakaF
-DOMAIN,stream3.misakaf.org # MisakaF
-DOMAIN,stream4.misakaf.org # MisakaF
-DOMAIN,film.ohhhh.org # NMEmby
-DOMAIN,free.xmsl.org # 垃圾影音 - 中转线路
-DOMAIN,stream.ntrrr.top # SYN Emby
-DOMAIN,emby.pilipiliultra.top # PiliPili - 主线路
-DOMAIN,e01.811920.xyz # TDD Emby
+# UHDNow 国际 CDN 线路
+DOMAIN,global.uhdnow.com
+# GUAI Emby
+DOMAIN,guaiguaiemby.83787.de
+# Jellyfin 探花 TV
+DOMAIN,tanhuatv.site
+# ACA Emby
+DOMAIN,emby.aca.best
+# ACA Pron Emby
+DOMAIN,porn.aca.best
+# PiliPili - CF路
+DOMAIN,emby.pilipiliultra.com
+# 垃圾影音 - CF线路
+DOMAIN,cf.emby.ml
+# MisakaF
+DOMAIN,stream1.misakaf.org
+# MisakaF
+DOMAIN,stream2.misakaf.org
+# MisakaF
+DOMAIN,stream3.misakaf.org
+# MisakaF
+DOMAIN,stream4.misakaf.org
+# NMEmby
+DOMAIN,film.ohhhh.org
+# 垃圾影音 - 中转线路
+DOMAIN,free.xmsl.org
+# SYN Emby
+DOMAIN,stream.ntrrr.top
+# PiliPili - 主线路
+DOMAIN,emby.pilipiliultra.top
+# TDD Emby
+DOMAIN,e01.811920.xyz
 DOMAIN,link00.okemby.org:8443
 DOMAIN-SUFFIX,sadchicktv.com
 DOMAIN-SUFFIX,lilyemby.com
 DOMAIN-SUFFIX,uhdnow.com
 DOMAIN-SUFFIX,nijigem.by
-DOMAIN-SUFFIX,zx.dadagay.com # guai 直连
+# guai 直连
+DOMAIN-SUFFIX,zx.dadagay.com

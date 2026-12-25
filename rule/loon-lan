@@ -1,16 +1,28 @@
 # 个人直连规则
 # 在 Loon 中订阅时策略选 DIRECT
-# 每条规则后面的注释写明用途，新增时请一并写注释
+# 每条规则上方注释写明用途，新增时请一并写注释；注释不能写在规则行尾，Loon 不认
 
-DOMAIN,v5.langge.uk # 待确认
-DOMAIN,nbtool8.com # NB 工具站，另有 nbtool8.js 脚本处理
-DOMAIN-KEYWORD,flowaccess # 待确认
-DOMAIN-KEYWORD,fastboostcdn.com # CDN
-DOMAIN-KEYWORD,webmota.com # 待确认
-DOMAIN,api.rc-backup.com # RevenueCat 订阅校验接口，配合重写规则
-DOMAIN-KEYWORD,cable.auth.com # 认证域名，归属待确认
-DOMAIN-KEYWORD,tiaomans # 待确认，疑似漫画/小说站
-DOMAIN-KEYWORD,bzmgcn # 待确认
-DOMAIN-KEYWORD,baozi # 包子漫画（待确认）
-DOMAIN-KEYWORD,ikmmh.com # 待确认
-DOMAIN-KEYWORD,gyks.cf # 待确认
+# 待确认
+DOMAIN,v5.langge.uk
+# NB 工具站，另有 nbtool8.js 脚本处理
+DOMAIN,nbtool8.com
+# 待确认
+DOMAIN-KEYWORD,flowaccess
+# CDN
+DOMAIN-KEYWORD,fastboostcdn.com
+# 待确认
+DOMAIN-KEYWORD,webmota.com
+# RevenueCat 订阅校验接口，配合重写规则
+DOMAIN,api.rc-backup.com
+# 认证域名，归属待确认
+DOMAIN-KEYWORD,cable.auth.com
+# 待确认，疑似漫画/小说站
+DOMAIN-KEYWORD,tiaomans
+# 待确认
+DOMAIN-KEYWORD,bzmgcn
+# 包子漫画（待确认）
+DOMAIN-KEYWORD,baozi
+# 待确认
+DOMAIN-KEYWORD,ikmmh.com
+# 待确认
+DOMAIN-KEYWORD,gyks.cf

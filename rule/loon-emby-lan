@@ -1,10 +1,16 @@
 # Emby 直连规则
 # 在 Loon 中订阅时策略选 DIRECT
-# 每条规则后面的注释写明用途，新增时请一并写注释
+# 每条规则上方注释写明用途，新增时请一并写注释；注释不能写在规则行尾，Loon 不认
 
-DOMAIN,uhd.eemby.qzz.io # Emby 服务器
-DOMAIN,okemby.wangjunqiang.dev # Emby 服务器
-DOMAIN,gy.emby.yun # Emby 服务器
-DOMAIN,emby.sadchicktv.com # Emby 服务器
-DOMAIN-KEYWORD,emos # Emos 相关（待确认）
-DOMAIN-KEYWORD,ap-cn01.emby.bangumi.ca # Emby 服务器
+# Emby 服务器
+DOMAIN,uhd.eemby.qzz.io
+# Emby 服务器
+DOMAIN,okemby.wangjunqiang.dev
+# Emby 服务器
+DOMAIN,gy.emby.yun
+# Emby 服务器
+DOMAIN,emby.sadchicktv.com
+# Emos 相关（待确认）
+DOMAIN-KEYWORD,emos
+# Emby 服务器
+DOMAIN-KEYWORD,ap-cn01.emby.bangumi.ca
