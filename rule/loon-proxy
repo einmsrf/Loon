@@ -2,23 +2,23 @@
 # 在 Loon 中订阅时策略选「香港手动策略」
 # 每条规则上方注释写明用途，新增时请一并写注释；注释不能写在规则行尾，Loon 不认
 
-# 成人视频站
+# pimpbunny
 DOMAIN-SUFFIX,pimpbunny.com
-# 图床/CDN
+# hanime1 封面图，建议美国节点
 DOMAIN-SUFFIX,iili.io
-# 视频嵌入 CDN
+# hanime1 视频播放地址
 DOMAIN-SUFFIX,hembed.com
 # Hanime1
 DOMAIN-SUFFIX,hanime1.me
 # JavDB
 DOMAIN-KEYWORD,javdb
-# 红果 AI 相关（待确认）
+# huangguoai
 DOMAIN-KEYWORD,huangguoai
-# 视频 CDN（待确认）
+# 禁漫天堂
 DOMAIN-KEYWORD,cdngwc.net
 # Pornhub
 DOMAIN-KEYWORD,pornhub.com
 # Pornhub CDN
 DOMAIN-KEYWORD,phncdn.com
-# 配置/订阅相关（待确认）
+# ykk订阅
 DOMAIN-SUFFIX,config.moe
