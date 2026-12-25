@@ -9,11 +9,11 @@ DOMAIN,nbtool8.com
 # 待确认
 DOMAIN-KEYWORD,flowaccess
 # CDN
-DOMAIN-KEYWORD,fastboostcdn.com
+DOMAIN-SUFFIX,fastboostcdn.com
 # RevenueCat 订阅校验接口，配合重写规则
 DOMAIN,api.rc-backup.com
 # Apple 中继服务器
-DOMAIN-KEYWORD,cable.auth.com
+DOMAIN-SUFFIX,cable.auth.com
 # 乐悦动漫
 DOMAIN-KEYWORD,tiaomans
 # 包子漫画
